@@ -227,3 +227,8 @@ __marimo__/
 
 server/.env
 server/project_study.db
+<<<<<<< HEAD
+=======
+.vercel
+.env*
+>>>>>>> 488fbf4 (chore: adiciona backend FastAPI para deploy)
